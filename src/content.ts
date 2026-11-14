@@ -58,6 +58,9 @@ export const work: WorkGroup[] = [
       { slug: "beatframe-eminem", title: "Eminem diss", tag: "Short" },
       { slug: "beatframe-kanye", title: "Kanye", tag: "Short" },
       { slug: "beatframe-travis", title: "Travis Scott moment", tag: "Short" },
+      { slug: "beatframe-kanye-taylor", title: "Kanye vs Taylor", tag: "Short" },
+      { slug: "beatframe-eminem-mariah", title: "Eminem vs Mariah", tag: "Short" },
+      { slug: "beatframe-kendrick-control", title: "Kendrick: \"Control\"", tag: "Short" },
     ],
   },
   {
@@ -119,11 +122,47 @@ export const work: WorkGroup[] = [
     ],
   },
   {
+    id: "tiktok-vn",
+    title: "Vietnamese TikTok talking-head",
+    meta: "TikTok · Vietnamese · 2026",
+    description:
+      "Story-driven talking-head videos in Vietnamese: tight cuts, word-by-word captions, comment pop-ups, B-roll and illustrated cutaways, plus clean skin retouching on the raw footage.",
+    videos: [
+      { slug: "tiktok-chong-no-co-bac", title: "Husband's gambling debt", tag: "Talking head" },
+      { slug: "tiktok-hieu-thao", title: "3 kinds of filial piety", tag: "Talking head" },
+      { slug: "tiktok-beauty-retouch", title: "Skin retouch pass", tag: "Retouch" },
+    ],
+  },
+  {
+    id: "viet-duc-home",
+    title: "Việt Đức Home",
+    meta: "Real estate & interiors · TikTok / Reels · 2026",
+    description:
+      "Short-form videos for a door manufacturer: a factory tour with paper-style title cards and an on-site install walkthrough with HUD-style callouts.",
+    videos: [
+      { slug: "vietduc-factory", title: "Factory tour", tag: "Brand video" },
+      { slug: "vietduc-hud", title: "On-site install, HUD style", tag: "Brand video" },
+    ],
+  },
+  {
+    id: "vlog-color",
+    title: "Vlog, montage & color",
+    meta: "Long-form · color grading · 2026",
+    description:
+      "A lifestyle vlog edit, a 4-minute music-driven memory montage built from 150+ photos and clips, and a color grade from S-Log3 footage.",
+    videos: [
+      { slug: "vlog-edit", title: "Lifestyle vlog", tag: "Vlog", orientation: "horizontal" },
+      { slug: "memory-montage", title: "Memory montage", tag: "Montage", orientation: "horizontal" },
+      { slug: "color-grade-tcl", title: "Log vs graded", tag: "Color" },
+    ],
+  },
+  {
     id: "ads",
     title: "Ads & product shorts",
     meta: "Client work · short-form",
     description: "Direct-response ads, product shorts and creator reels.",
     videos: [
+      { slug: "jic-duct-cleaning-ad", title: "J.I.C duct cleaning", tag: "Ad" },
       { slug: "archie-proof-ad", title: "Proof ad", tag: "Ad" },
       { slug: "archie-lead-form-ad", title: "Lead form ad", tag: "Ad" },
       { slug: "nikhil-1", title: "Creator reel", tag: "Reel" },
@@ -276,6 +315,9 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
           { slug: "beatframe-eminem", title: "Eminem diss", tag: "Short" },
           { slug: "beatframe-kanye", title: "Kanye", tag: "Short" },
           { slug: "beatframe-travis", title: "Khoảnh khắc Travis Scott", tag: "Short" },
+          { slug: "beatframe-kanye-taylor", title: "Kanye vs Taylor", tag: "Short" },
+          { slug: "beatframe-eminem-mariah", title: "Eminem vs Mariah", tag: "Short" },
+          { slug: "beatframe-kendrick-control", title: "Kendrick: \"Control\"", tag: "Short" },
         ],
       },
       {
@@ -331,11 +373,47 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
         ],
       },
       {
+        id: "tiktok-vn",
+        title: "Talking-head TikTok tiếng Việt",
+        meta: "TikTok · tiếng Việt · 2026",
+        description:
+          "Video talking-head kể chuyện bằng tiếng Việt: cắt gọn, phụ đề từng chữ, bình luận pop-up, B-roll và hình minh họa, kèm chỉnh da trên footage gốc.",
+        videos: [
+          { slug: "tiktok-chong-no-co-bac", title: "Chồng nợ cờ bạc", tag: "Talking head" },
+          { slug: "tiktok-hieu-thao", title: "3 kiểu hiếu thảo", tag: "Talking head" },
+          { slug: "tiktok-beauty-retouch", title: "Chỉnh da (retouch)", tag: "Retouch" },
+        ],
+      },
+      {
+        id: "viet-duc-home",
+        title: "Việt Đức Home",
+        meta: "Bất động sản & nội thất · TikTok / Reels · 2026",
+        description:
+          "Video ngắn cho nhà sản xuất cửa: tham quan xưởng với title card phong cách giấy, và video lắp đặt thực tế với chú thích kiểu HUD.",
+        videos: [
+          { slug: "vietduc-factory", title: "Tham quan xưởng", tag: "Video thương hiệu" },
+          { slug: "vietduc-hud", title: "Lắp đặt thực tế, bản HUD", tag: "Video thương hiệu" },
+        ],
+      },
+      {
+        id: "vlog-color",
+        title: "Vlog, montage & chỉnh màu",
+        meta: "Video dài · chỉnh màu · 2026",
+        description:
+          "Một video vlog đời sống, một montage kỷ niệm dài 4 phút theo nhạc dựng từ hơn 150 ảnh và clip, và chỉnh màu từ footage S-Log3.",
+        videos: [
+          { slug: "vlog-edit", title: "Vlog đời sống", tag: "Vlog", orientation: "horizontal" },
+          { slug: "memory-montage", title: "Montage kỷ niệm", tag: "Montage", orientation: "horizontal" },
+          { slug: "color-grade-tcl", title: "Log và sau khi chỉnh", tag: "Chỉnh màu" },
+        ],
+      },
+      {
         id: "ads",
         title: "Quảng cáo & video sản phẩm",
         meta: "Dự án khách hàng · video ngắn",
         description: "Quảng cáo chuyển đổi trực tiếp, video sản phẩm và reels cho creator.",
         videos: [
+          { slug: "jic-duct-cleaning-ad", title: "J.I.C vệ sinh ống gió", tag: "Ad" },
           { slug: "archie-proof-ad", title: "Quảng cáo proof", tag: "Ad" },
           { slug: "archie-lead-form-ad", title: "Quảng cáo lead form", tag: "Ad" },
           { slug: "nikhil-1", title: "Creator reel", tag: "Reel" },
