@@ -126,11 +126,9 @@ export const work: WorkGroup[] = [
     title: "Vietnamese TikTok talking-head",
     meta: "TikTok · Vietnamese · 2026",
     description:
-      "Story-driven talking-head videos in Vietnamese: tight cuts, word-by-word captions, comment pop-ups, B-roll and illustrated cutaways, plus clean skin retouching on the raw footage.",
+      "Story-driven talking-head videos in Vietnamese: tight cuts, word-by-word captions, comment pop-ups, B-roll and illustrated cutaways.",
     videos: [
       { slug: "tiktok-chong-no-co-bac", title: "Husband's gambling debt", tag: "Talking head" },
-      { slug: "tiktok-hieu-thao", title: "3 kinds of filial piety", tag: "Talking head" },
-      { slug: "tiktok-beauty-retouch", title: "Skin retouch pass", tag: "Retouch" },
     ],
   },
   {
@@ -145,15 +143,13 @@ export const work: WorkGroup[] = [
     ],
   },
   {
-    id: "vlog-color",
-    title: "Vlog, montage & color",
-    meta: "Long-form · color grading · 2026",
+    id: "vlog",
+    title: "Lifestyle vlog",
+    meta: "Long-form · YouTube vlog · 2026",
     description:
-      "A lifestyle vlog edit, a 4-minute music-driven memory montage built from 150+ photos and clips, and a color grade from S-Log3 footage.",
+      "A day-in-the-life vlog edit: pacing, music and handwritten-style titles that keep a long, casual video easy to watch.",
     videos: [
       { slug: "vlog-edit", title: "Lifestyle vlog", tag: "Vlog", orientation: "horizontal" },
-      { slug: "memory-montage", title: "Memory montage", tag: "Montage", orientation: "horizontal" },
-      { slug: "color-grade-tcl", title: "Log vs graded", tag: "Color" },
     ],
   },
   {
@@ -377,11 +373,9 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
         title: "Talking-head TikTok tiếng Việt",
         meta: "TikTok · tiếng Việt · 2026",
         description:
-          "Video talking-head kể chuyện bằng tiếng Việt: cắt gọn, phụ đề từng chữ, bình luận pop-up, B-roll và hình minh họa, kèm chỉnh da trên footage gốc.",
+          "Video talking-head kể chuyện bằng tiếng Việt: cắt gọn, phụ đề từng chữ, bình luận pop-up, B-roll và hình minh họa.",
         videos: [
           { slug: "tiktok-chong-no-co-bac", title: "Chồng nợ cờ bạc", tag: "Talking head" },
-          { slug: "tiktok-hieu-thao", title: "3 kiểu hiếu thảo", tag: "Talking head" },
-          { slug: "tiktok-beauty-retouch", title: "Chỉnh da (retouch)", tag: "Retouch" },
         ],
       },
       {
@@ -396,15 +390,13 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
         ],
       },
       {
-        id: "vlog-color",
-        title: "Vlog, montage & chỉnh màu",
-        meta: "Video dài · chỉnh màu · 2026",
+        id: "vlog",
+        title: "Vlog đời sống",
+        meta: "Video dài · vlog YouTube · 2026",
         description:
-          "Một video vlog đời sống, một montage kỷ niệm dài 4 phút theo nhạc dựng từ hơn 150 ảnh và clip, và chỉnh màu từ footage S-Log3.",
+          "Dựng vlog một ngày đời thường: nhịp dựng, nhạc và chữ viết tay giúp video dài, tự nhiên vẫn dễ xem.",
         videos: [
           { slug: "vlog-edit", title: "Vlog đời sống", tag: "Vlog", orientation: "horizontal" },
-          { slug: "memory-montage", title: "Montage kỷ niệm", tag: "Montage", orientation: "horizontal" },
-          { slug: "color-grade-tcl", title: "Log và sau khi chỉnh", tag: "Chỉnh màu" },
         ],
       },
       {
