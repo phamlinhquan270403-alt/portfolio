@@ -153,6 +153,17 @@ export const work: WorkGroup[] = [
     ],
   },
   {
+    id: "history",
+    title: "History explainers",
+    meta: "Long-form YouTube · motion graphics · 2026",
+    description:
+      "Documentary-style history explainers: animated charts, kinetic titles and archival footage for a business-history piece, and paper maps with collage cut-outs for a geography story.",
+    videos: [
+      { slug: "history-crash-1929", title: "The Crash of 1929", tag: "History doc", orientation: "horizontal" },
+      { slug: "history-louisiana-purchase", title: "The Louisiana Purchase", tag: "Map explainer", orientation: "horizontal" },
+    ],
+  },
+  {
     id: "ads",
     title: "Ads & product shorts",
     meta: "Client work · short-form",
@@ -397,6 +408,17 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
           "Dựng vlog một ngày đời thường: nhịp dựng, nhạc và chữ viết tay giúp video dài, tự nhiên vẫn dễ xem.",
         videos: [
           { slug: "vlog-edit", title: "Vlog đời sống", tag: "Vlog", orientation: "horizontal" },
+        ],
+      },
+      {
+        id: "history",
+        title: "Video giải thích lịch sử",
+        meta: "YouTube long-form · motion graphics · 2026",
+        description:
+          "Video giải thích lịch sử phong cách phim tài liệu: biểu đồ động, chữ chuyển động và tư liệu lưu trữ cho câu chuyện lịch sử kinh doanh, cùng bản đồ giấy và cắt dán collage cho câu chuyện địa lý.",
+        videos: [
+          { slug: "history-crash-1929", title: "Sụp đổ chứng khoán 1929", tag: "Phim tài liệu", orientation: "horizontal" },
+          { slug: "history-louisiana-purchase", title: "Thương vụ Louisiana", tag: "Giải thích bản đồ", orientation: "horizontal" },
         ],
       },
       {
