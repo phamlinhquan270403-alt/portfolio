@@ -77,6 +77,31 @@ export const work: WorkGroup[] = [
     ],
   },
   {
+    id: "youtube-longform",
+    title: "YouTube explainers & compilations",
+    meta: "Long-form YouTube · explainers, faceless, compilations · 2026",
+    description:
+      "Full YouTube edits across formats: an 8-minute Spider-Man web-shooter explainer mixing film clips and comic panels, an 8-minute stick-figure explainer on why Android gave up on Face ID, an SNL compilation with name call-outs and punch-line captions, a cinematic Tom Platz bio-doc opener, a German faceless DIY video and a picture-led explainer on the Sleipnir crane vessel.",
+    videos: [
+      { slug: "explainer-webshooters", title: "Spider-Man's web-shooters", tag: "Explainer · 8 min", orientation: "horizontal" },
+      { slug: "explainer-face-id", title: "Why Android gave up on Face ID", tag: "Explainer · 8 min", orientation: "horizontal" },
+      { slug: "snl-off-script", title: "SNL: when the cast goes off script", tag: "Compilation", orientation: "horizontal" },
+      { slug: "platz-s1", title: "Tom Platz", tag: "Cinematic bio-doc", orientation: "horizontal" },
+      { slug: "faceless-rammbrunnen", title: "Driven well (German)", tag: "Faceless", orientation: "horizontal" },
+      { slug: "explainer-sleipnir", title: "Sleipnir, the giant crane ship", tag: "Explainer", orientation: "horizontal" },
+    ],
+  },
+  {
+    id: "motion-graphics",
+    title: "Motion graphics",
+    meta: "Faceless course video · 2026",
+    description:
+      "A faceless online-course intro built entirely from motion graphics: UI mock-ups, kinetic type, a lesson timeline and progress states, all timed to the voiceover in a lime-on-black brand palette.",
+    videos: [
+      { slug: "motion-course-restructure", title: "Online course intro", tag: "Motion graphics", orientation: "horizontal" },
+    ],
+  },
+  {
     id: "creators",
     title: "US creator Reels",
     meta: "Instagram · via a creative agency · 2024 → 2025",
@@ -142,6 +167,8 @@ export const work: WorkGroup[] = [
       "Story-driven talking-head videos in Vietnamese: tight cuts, word-by-word captions, comment pop-ups, B-roll and illustrated cutaways.",
     videos: [
       { slug: "tiktok-chong-no-co-bac", title: "Husband's gambling debt", tag: "Talking head" },
+      { slug: "tiktok-phuc-phan-me-chong", title: "The daughter-in-law is the family's luck", tag: "Talking head" },
+      { slug: "tiktok-con-gai-tho-bo-me-de", title: "Can a married daughter honour her parents?", tag: "Talking head" },
     ],
   },
   {
@@ -153,6 +180,16 @@ export const work: WorkGroup[] = [
     videos: [
       { slug: "vietduc-factory", title: "Factory tour", tag: "Brand video" },
       { slug: "vietduc-hud", title: "On-site install, HUD style", tag: "Brand video" },
+    ],
+  },
+  {
+    id: "ngoc-property",
+    title: "Ngọc Property",
+    meta: "Real estate · TikTok / Reels · 2026",
+    description:
+      "A real-estate explainer for a property consultant on how the new expressway changes demand for small hotels in Vũng Tàu: satellite map zooms with an animated route, kinetic titles, drive-through and on-site B-roll, and a colour grade from log footage.",
+    videos: [
+      { slug: "vt01-cao-toc", title: "The expressway is getting closer", tag: "Real estate" },
     ],
   },
   {
@@ -343,6 +380,31 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
         ],
       },
       {
+        id: "youtube-longform",
+        title: "Video giải thích & tổng hợp YouTube",
+        meta: "YouTube long-form · giải thích, faceless, tổng hợp · 2026",
+        description:
+          "Các bản dựng YouTube hoàn chỉnh ở nhiều định dạng: video 8 phút giải thích web-shooter của Spider-Man kết hợp cảnh phim và khung truyện tranh, video 8 phút dùng người que giải thích vì sao Android bỏ Face ID, video tổng hợp SNL có chú thích tên và phụ đề câu chốt, phần mở đầu phim tiểu sử Tom Platz phong cách điện ảnh, video faceless tiếng Đức về tự làm giếng, và video giải thích bằng hình ảnh về tàu cẩu Sleipnir.",
+        videos: [
+          { slug: "explainer-webshooters", title: "Web-shooter của Spider-Man", tag: "Giải thích · 8 phút", orientation: "horizontal" },
+          { slug: "explainer-face-id", title: "Vì sao Android bỏ Face ID", tag: "Giải thích · 8 phút", orientation: "horizontal" },
+          { slug: "snl-off-script", title: "SNL: khi diễn viên ra khỏi kịch bản", tag: "Tổng hợp", orientation: "horizontal" },
+          { slug: "platz-s1", title: "Tom Platz", tag: "Phim tiểu sử", orientation: "horizontal" },
+          { slug: "faceless-rammbrunnen", title: "Giếng đóng (tiếng Đức)", tag: "Faceless", orientation: "horizontal" },
+          { slug: "explainer-sleipnir", title: "Sleipnir, tàu cẩu khổng lồ", tag: "Giải thích", orientation: "horizontal" },
+        ],
+      },
+      {
+        id: "motion-graphics",
+        title: "Motion graphics",
+        meta: "Video khóa học không lộ mặt · 2026",
+        description:
+          "Phần mở đầu khóa học online không lộ mặt, dựng hoàn toàn bằng motion graphics: giao diện mô phỏng, chữ chuyển động, timeline bài học và trạng thái tiến độ, khớp theo voice-over với bảng màu xanh chanh trên nền đen.",
+        videos: [
+          { slug: "motion-course-restructure", title: "Mở đầu khóa học online", tag: "Motion graphics", orientation: "horizontal" },
+        ],
+      },
+      {
         id: "creators",
         title: "Reels cho creator Mỹ",
         meta: "Instagram · qua agency sáng tạo · 2024 → 2025",
@@ -402,6 +464,8 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
           "Video talking-head kể chuyện bằng tiếng Việt: cắt gọn, phụ đề từng chữ, bình luận pop-up, B-roll và hình minh họa.",
         videos: [
           { slug: "tiktok-chong-no-co-bac", title: "Chồng nợ cờ bạc", tag: "Talking head" },
+          { slug: "tiktok-phuc-phan-me-chong", title: "Phúc phần mẹ chồng ở con dâu", tag: "Talking head" },
+          { slug: "tiktok-con-gai-tho-bo-me-de", title: "Con gái lấy chồng thờ bố mẹ đẻ", tag: "Talking head" },
         ],
       },
       {
@@ -413,6 +477,16 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
         videos: [
           { slug: "vietduc-factory", title: "Tham quan xưởng", tag: "Video thương hiệu" },
           { slug: "vietduc-hud", title: "Lắp đặt thực tế, bản HUD", tag: "Video thương hiệu" },
+        ],
+      },
+      {
+        id: "ngoc-property",
+        title: "Ngọc Property",
+        meta: "Bất động sản · TikTok / Reels · 2026",
+        description:
+          "Video giải thích bất động sản cho chuyên viên tư vấn: cao tốc mới thay đổi nhu cầu khách sạn nhỏ ở Vũng Tàu ra sao. Bản đồ vệ tinh zoom kèm tuyến đường chuyển động, chữ động, B-roll trên xe và tại dự án, chỉnh màu từ footage log.",
+        videos: [
+          { slug: "vt01-cao-toc", title: "Cao tốc càng gần", tag: "Bất động sản" },
         ],
       },
       {
