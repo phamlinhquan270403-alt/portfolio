@@ -109,7 +109,7 @@ export function VideoCard({
       <div
         onPointerEnter={(event) => event.pointerType === "mouse" && playMuted()}
         onPointerLeave={(event) => event.pointerType === "mouse" && stop()}
-        className={`group relative w-full overflow-hidden border border-ink bg-ink ${horizontal ? "aspect-video" : "aspect-[9/16]"}`}
+        className={`group relative w-full overflow-hidden border border-ink bg-ink ${horizontal ? "aspect-video" : video.orientation === "portrait" ? "aspect-[4/5]" : "aspect-[9/16]"}`}
       >
         <button
           type="button"

@@ -34,7 +34,7 @@ export type Video = {
   slug: string;
   title: string;
   tag: string;
-  orientation?: "vertical" | "horizontal";
+  orientation?: "vertical" | "horizontal" | "portrait";
 };
 
 export type WorkGroup = {
@@ -122,8 +122,12 @@ export const work: WorkGroup[] = [
     id: "ai-higgsfield",
     title: "AI videos / Higgsfield",
     meta: "AI-generated video · Higgsfield · 2026",
-    description: "Selected AI video work created with Higgsfield, from short-form hooks to longer visual storytelling pieces.",
+    description:
+      "Selected AI video work created with Higgsfield: full direct-response ads (a live-action-style drama, a Pixar-style story ad and a UGC-style health ad, shown here with one hook each), short-form hooks and longer visual storytelling pieces.",
     videos: [
+      { slug: "drama-ad-pawn-shop", title: "Drama ad: the pawn shop", tag: "AI drama · hook" },
+      { slug: "song-ad-coroner", title: "Pixar-style ad: the coroner", tag: "AI ad · hook" },
+      { slug: "ai-ad-toenail", title: "AI ad: toenail fungus", tag: "AI ad · full" },
       { slug: "ai-ad-hook-01", title: "Ad hook 01", tag: "AI video" },
       { slug: "ai-ad-hook-02", title: "Ad hook 02", tag: "AI video" },
       { slug: "ai-mwh-16", title: "MWH #16", tag: "AI video" },
@@ -193,12 +197,36 @@ export const work: WorkGroup[] = [
     ],
   },
   {
+    id: "thu-cuc",
+    title: "Thu Cúc TCI hospital",
+    meta: "Healthcare · TikTok / Reels · Vietnamese · 2026",
+    description:
+      "Doctor-led explainers on knee osteoarthritis for a hospital: talking-head cuts, branded callout cards for each key point, word-by-word captions and examination B-roll.",
+    videos: [
+      { slug: "thucuc-tham-kham", title: "Knee check-up: three goals", tag: "Healthcare" },
+      { slug: "thucuc-bao-ton", title: "Conservative treatment", tag: "Healthcare" },
+      { slug: "thucuc-thuoc", title: "Why pills alone aren't enough", tag: "Healthcare" },
+    ],
+  },
+  {
+    id: "thai-anh-dental",
+    title: "Thái Anh Dental",
+    meta: "Dental clinic · Facebook ads · 4:5 · 2026",
+    description:
+      "Two 4:5 Facebook ad versions for a dental clinic's braces offer: one with a fixed offer banner, one with a cream-and-gold frame and animated price callouts, both cut to a voiceover.",
+    videos: [
+      { slug: "thaianh-banner", title: "Braces offer, fixed banner", tag: "Facebook ad", orientation: "portrait" },
+      { slug: "thaianh-gold-frame", title: "Braces offer, gold frame", tag: "Facebook ad", orientation: "portrait" },
+    ],
+  },
+  {
     id: "vlog",
-    title: "Lifestyle vlog",
+    title: "Vlogs",
     meta: "Long-form · YouTube vlog · 2026",
     description:
-      "A day-in-the-life vlog edit: pacing, music and handwritten-style titles that keep a long, casual video easy to watch.",
+      "Two long-form vlogs: a day-in-the-life edit with handwritten-style titles, and an 8-minute Toronto travel vlog with city B-roll, small subtitles and a camera-screen photo ending. Pacing and music keep long, casual footage easy to watch.",
     videos: [
+      { slug: "vlog-toronto", title: "Toronto travel vlog", tag: "Vlog · 8 min", orientation: "horizontal" },
       { slug: "vlog-edit", title: "Lifestyle vlog", tag: "Vlog", orientation: "horizontal" },
     ],
   },
@@ -208,6 +236,7 @@ export const work: WorkGroup[] = [
     meta: "Client work · short-form",
     description: "Direct-response ads, product shorts and creator reels.",
     videos: [
+      { slug: "fiesta-condom-ad", title: "Fiesta: what to do if it breaks", tag: "TikTok ad" },
       { slug: "jic-duct-cleaning-ad", title: "J.I.C duct cleaning", tag: "Ad" },
       { slug: "archie-proof-ad", title: "Proof ad", tag: "Ad" },
       { slug: "archie-lead-form-ad", title: "Lead form ad", tag: "Ad" },
@@ -419,8 +448,12 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
         id: "ai-higgsfield",
         title: "Video AI / Higgsfield",
         meta: "Video tạo bằng AI · Higgsfield · 2026",
-        description: "Các video AI tiêu biểu tạo bằng Higgsfield, từ hook video ngắn đến các tác phẩm kể chuyện hình ảnh dài hơn.",
+        description:
+          "Các video AI tiêu biểu tạo bằng Higgsfield: quảng cáo chuyển đổi hoàn chỉnh (drama phong cách người thật, quảng cáo kể chuyện kiểu Pixar và quảng cáo sức khỏe kiểu UGC, mỗi video đăng một hook), hook video ngắn và các tác phẩm kể chuyện hình ảnh dài hơn.",
         videos: [
+          { slug: "drama-ad-pawn-shop", title: "Drama ad: tiệm cầm đồ", tag: "Drama AI · hook" },
+          { slug: "song-ad-coroner", title: "Quảng cáo kiểu Pixar: bác sĩ pháp y", tag: "Quảng cáo AI · hook" },
+          { slug: "ai-ad-toenail", title: "Quảng cáo AI: nấm móng chân", tag: "Quảng cáo AI · bản đầy đủ" },
           { slug: "ai-ad-hook-01", title: "Ad hook 01", tag: "Video AI" },
           { slug: "ai-ad-hook-02", title: "Ad hook 02", tag: "Video AI" },
           { slug: "ai-mwh-16", title: "MWH #16", tag: "Video AI" },
@@ -490,12 +523,36 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
         ],
       },
       {
+        id: "thu-cuc",
+        title: "Bệnh viện Thu Cúc TCI",
+        meta: "Y tế · TikTok / Reels · tiếng Việt · 2026",
+        description:
+          "Video bác sĩ giải thích về thoái hóa khớp gối cho bệnh viện: cắt talking-head, thẻ chú thích theo nhận diện thương hiệu cho từng ý chính, phụ đề từng chữ và B-roll thăm khám.",
+        videos: [
+          { slug: "thucuc-tham-kham", title: "Thăm khám khớp gối: 3 mục tiêu", tag: "Y tế" },
+          { slug: "thucuc-bao-ton", title: "Điều trị bảo tồn", tag: "Y tế" },
+          { slug: "thucuc-thuoc", title: "Thuốc chỉ kiểm soát triệu chứng", tag: "Y tế" },
+        ],
+      },
+      {
+        id: "thai-anh-dental",
+        title: "Nha khoa Thái Anh",
+        meta: "Nha khoa · quảng cáo Facebook · 4:5 · 2026",
+        description:
+          "Hai phiên bản quảng cáo Facebook 4:5 cho ưu đãi niềng răng của phòng khám nha khoa: một bản có banner ưu đãi cố định, một bản khung viền kem vàng với chú thích giá chuyển động, cả hai dựng theo voice-over.",
+        videos: [
+          { slug: "thaianh-banner", title: "Ưu đãi niềng răng, banner cố định", tag: "Quảng cáo Facebook", orientation: "portrait" },
+          { slug: "thaianh-gold-frame", title: "Ưu đãi niềng răng, khung viền vàng", tag: "Quảng cáo Facebook", orientation: "portrait" },
+        ],
+      },
+      {
         id: "vlog",
-        title: "Vlog đời sống",
+        title: "Vlog",
         meta: "Video dài · vlog YouTube · 2026",
         description:
-          "Dựng vlog một ngày đời thường: nhịp dựng, nhạc và chữ viết tay giúp video dài, tự nhiên vẫn dễ xem.",
+          "Hai vlog dài: một vlog một ngày đời thường với chữ viết tay, và vlog du lịch Toronto 8 phút với B-roll thành phố, phụ đề nhỏ và đoạn kết dạng màn hình máy ảnh. Nhịp dựng và nhạc giúp video dài, tự nhiên vẫn dễ xem.",
         videos: [
+          { slug: "vlog-toronto", title: "Vlog du lịch Toronto", tag: "Vlog · 8 phút", orientation: "horizontal" },
           { slug: "vlog-edit", title: "Vlog đời sống", tag: "Vlog", orientation: "horizontal" },
         ],
       },
@@ -505,6 +562,7 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
         meta: "Dự án khách hàng · video ngắn",
         description: "Quảng cáo chuyển đổi trực tiếp, video sản phẩm và reels cho creator.",
         videos: [
+          { slug: "fiesta-condom-ad", title: "Fiesta: rách bao thì làm gì", tag: "Quảng cáo TikTok" },
           { slug: "jic-duct-cleaning-ad", title: "J.I.C vệ sinh ống gió", tag: "Ad" },
           { slug: "archie-proof-ad", title: "Quảng cáo proof", tag: "Ad" },
           { slug: "archie-lead-form-ad", title: "Quảng cáo lead form", tag: "Ad" },
