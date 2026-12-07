@@ -197,29 +197,6 @@ export const work: WorkGroup[] = [
     ],
   },
   {
-    id: "thu-cuc",
-    title: "Thu Cúc TCI hospital",
-    meta: "Healthcare · TikTok / Reels · Vietnamese · 2026",
-    description:
-      "Doctor-led explainers on knee osteoarthritis for a hospital: talking-head cuts, branded callout cards for each key point, word-by-word captions and examination B-roll.",
-    videos: [
-      { slug: "thucuc-tham-kham", title: "Knee check-up: three goals", tag: "Healthcare" },
-      { slug: "thucuc-bao-ton", title: "Conservative treatment", tag: "Healthcare" },
-      { slug: "thucuc-thuoc", title: "Why pills alone aren't enough", tag: "Healthcare" },
-    ],
-  },
-  {
-    id: "thai-anh-dental",
-    title: "Thái Anh Dental",
-    meta: "Dental clinic · Facebook ads · 4:5 · 2026",
-    description:
-      "Two 4:5 Facebook ad versions for a dental clinic's braces offer: one with a fixed offer banner, one with a cream-and-gold frame and animated price callouts, both cut to a voiceover.",
-    videos: [
-      { slug: "thaianh-banner", title: "Braces offer, fixed banner", tag: "Facebook ad", orientation: "portrait" },
-      { slug: "thaianh-gold-frame", title: "Braces offer, gold frame", tag: "Facebook ad", orientation: "portrait" },
-    ],
-  },
-  {
     id: "vlog",
     title: "Vlogs",
     meta: "Long-form · YouTube vlog · 2026",
@@ -520,29 +497,6 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
           "Video giải thích bất động sản cho chuyên viên tư vấn: cao tốc mới thay đổi nhu cầu khách sạn nhỏ ở Vũng Tàu ra sao. Bản đồ vệ tinh zoom kèm tuyến đường chuyển động, chữ động, B-roll trên xe và tại dự án, chỉnh màu từ footage log.",
         videos: [
           { slug: "vt01-cao-toc", title: "Cao tốc càng gần", tag: "Bất động sản" },
-        ],
-      },
-      {
-        id: "thu-cuc",
-        title: "Bệnh viện Thu Cúc TCI",
-        meta: "Y tế · TikTok / Reels · tiếng Việt · 2026",
-        description:
-          "Video bác sĩ giải thích về thoái hóa khớp gối cho bệnh viện: cắt talking-head, thẻ chú thích theo nhận diện thương hiệu cho từng ý chính, phụ đề từng chữ và B-roll thăm khám.",
-        videos: [
-          { slug: "thucuc-tham-kham", title: "Thăm khám khớp gối: 3 mục tiêu", tag: "Y tế" },
-          { slug: "thucuc-bao-ton", title: "Điều trị bảo tồn", tag: "Y tế" },
-          { slug: "thucuc-thuoc", title: "Thuốc chỉ kiểm soát triệu chứng", tag: "Y tế" },
-        ],
-      },
-      {
-        id: "thai-anh-dental",
-        title: "Nha khoa Thái Anh",
-        meta: "Nha khoa · quảng cáo Facebook · 4:5 · 2026",
-        description:
-          "Hai phiên bản quảng cáo Facebook 4:5 cho ưu đãi niềng răng của phòng khám nha khoa: một bản có banner ưu đãi cố định, một bản khung viền kem vàng với chú thích giá chuyển động, cả hai dựng theo voice-over.",
-        videos: [
-          { slug: "thaianh-banner", title: "Ưu đãi niềng răng, banner cố định", tag: "Quảng cáo Facebook", orientation: "portrait" },
-          { slug: "thaianh-gold-frame", title: "Ưu đãi niềng răng, khung viền vàng", tag: "Quảng cáo Facebook", orientation: "portrait" },
         ],
       },
       {
