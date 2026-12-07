@@ -68,10 +68,10 @@ export const work: WorkGroup[] = [
     title: "History explainers",
     meta: "Long-form YouTube · motion graphics · 2026",
     description:
-      "Documentary-style history explainers: two full 10-minute narratives on the Fall of Rome and the Vikings (illustrated scenes, parallax, weather and light effects, kinetic titles, map animation), animated charts and archival footage for a business-history piece, and paper maps with collage cut-outs for a geography story.",
+      "Documentary-style history explainers: a full 10-minute episode on the Fall of Rome and a 2-minute Viking opening (illustrated scenes, parallax, weather and light effects, kinetic titles, map animation), animated charts and archival footage for a business-history piece, and paper maps with collage cut-outs for a geography story.",
     videos: [
       { slug: "history-fall-of-rome", title: "The Fall of Rome", tag: "Full episode · 10 min", orientation: "horizontal" },
-      { slug: "history-vikings", title: "The Vikings", tag: "Full episode · 10 min", orientation: "horizontal" },
+      { slug: "history-vikings-2min", title: "The Vikings", tag: "Opening · 2 min", orientation: "horizontal" },
       { slug: "history-crash-1929", title: "The Crash of 1929", tag: "History doc", orientation: "horizontal" },
       { slug: "history-louisiana-purchase", title: "The Louisiana Purchase", tag: "Map explainer", orientation: "horizontal" },
     ],
@@ -371,10 +371,10 @@ export const localizedContent: Record<Locale, PortfolioContent> = {
         title: "Video giải thích lịch sử",
         meta: "YouTube long-form · motion graphics · 2026",
         description:
-          "Video giải thích lịch sử phong cách phim tài liệu: hai tập hoàn chỉnh 10 phút về sự sụp đổ của La Mã và người Viking (cảnh minh họa, parallax, hiệu ứng thời tiết và ánh sáng, chữ chuyển động, bản đồ động), biểu đồ động và tư liệu lưu trữ cho câu chuyện lịch sử kinh doanh, cùng bản đồ giấy và cắt dán collage cho câu chuyện địa lý.",
+          "Video giải thích lịch sử phong cách phim tài liệu: tập hoàn chỉnh 10 phút về sự sụp đổ của La Mã và phần mở đầu 2 phút về người Viking (cảnh minh họa, parallax, hiệu ứng thời tiết và ánh sáng, chữ chuyển động, bản đồ động), biểu đồ động và tư liệu lưu trữ cho câu chuyện lịch sử kinh doanh, cùng bản đồ giấy và cắt dán collage cho câu chuyện địa lý.",
         videos: [
           { slug: "history-fall-of-rome", title: "Sự sụp đổ của La Mã", tag: "Tập đầy đủ · 10 phút", orientation: "horizontal" },
-          { slug: "history-vikings", title: "Người Viking", tag: "Tập đầy đủ · 10 phút", orientation: "horizontal" },
+          { slug: "history-vikings-2min", title: "Người Viking", tag: "Mở đầu · 2 phút", orientation: "horizontal" },
           { slug: "history-crash-1929", title: "Sụp đổ chứng khoán 1929", tag: "Phim tài liệu", orientation: "horizontal" },
           { slug: "history-louisiana-purchase", title: "Thương vụ Louisiana", tag: "Giải thích bản đồ", orientation: "horizontal" },
         ],
