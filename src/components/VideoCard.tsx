@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import type { PortfolioLabels, Video } from "@/content";
 
 const SOUND_EVENT = "portfolio:sound";
+// Videos and posters are served from Azure Blob Storage, not from public/.
+const MEDIA_BASE = "https://qhstudiomediaepd3s.blob.core.windows.net/work/portfolio";
 
 function formatTime(seconds: number) {
   if (!Number.isFinite(seconds)) return "0:00";
@@ -119,8 +121,8 @@ export function VideoCard({
         >
           <video
             ref={ref}
-            src={`/work/${video.slug}.mp4`}
-            poster={`/work/${video.slug}.jpg`}
+            src={`${MEDIA_BASE}/${video.slug}.mp4`}
+            poster={`${MEDIA_BASE}/${video.slug}.jpg`}
             preload="metadata"
             muted={state !== "sound"}
             loop
